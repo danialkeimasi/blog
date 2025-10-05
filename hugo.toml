@@ -1,0 +1,74 @@
+baseURL = "https://kmasi.ir/"
+languageCode = "en-us"
+title = "Danial Keimasi"
+theme = "PaperMod"
+enableInlineShortcodes = true
+
+[pagination]
+  pagerSize = 10
+
+[params]
+  env = "production"
+  defaultTheme = "auto"
+  description = "Thoughts on software, data, and building things."
+  author = "Danial Keimasi"
+  ShowReadingTime = true
+  ShowShareButtons = true
+  ShowCodeCopyButtons = true
+  ShowBreadCrumbs = true
+  ShowPostNavLinks = true
+  ShowWordCount = true
+  ShowToc = true
+  TocOpen = true
+  DisplayFullLangName = true
+  ShowRssButtonInSectionTermList = true
+
+  [params.assets]
+    disableHLJS = true
+    favicon = "favicon.ico"
+
+  [params.homeInfoParams]
+    Title = "Hello, I'm Danial"
+    Content = "Welcome to my personal blog where I share notes on software engineering, and life-long learning."
+
+  [[params.socialIcons]]
+    name = "github"
+    url = "https://github.com/danialkeimasi"
+
+  [[params.socialIcons]]
+    name = "linkedin"
+    url = "https://www.linkedin.com/in/danialkeimasi/"
+
+[menu]
+  [[menu.main]]
+    identifier = "posts"
+    name = "Posts"
+    url = "/posts/"
+    weight = 10
+
+  [[menu.main]]
+    identifier = "tags"
+    name = "Tags"
+    url = "/tags/"
+    weight = 20
+
+  [[menu.main]]
+    identifier = "about"
+    name = "About"
+    url = "/about/"
+    weight = 30
+
+[taxonomies]
+  category = "categories"
+  tag = "tags"
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+[markup]
+  [markup.highlight]
+    codeFences = true
+    guessSyntax = true
+    lineNos = true
+    noClasses = false
+    style = "monokai"

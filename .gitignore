@@ -1,0 +1,9 @@
+# Hugo build output
+public/
+resources/_gen/
+
+# Hugo cache
+.hugo_build.lock
+
+# Node modules (if using npm tooling)
+node_modules/
